@@ -1,0 +1,88 @@
+# Knowledge Base for AI Chatbot
+
+hello,hi,hey,hii,helo,hai|Hello! I'm CodeAlphaBot. How can I help you today?
+bye,goodbye,see you,exit,quit|Goodbye! Have a great day. Type 'hello' anytime to chat again.
+thanks,thank you,thx|You're welcome! Happy to help.
+name,who are you,what are you|I'm a rule-based AI chatbot built in Java for the CodeAlpha internship.
+how are you,how are u|I'm just a program, but I'm running smoothly! How are you?
+what can you do,help,features|I can answer FAQs, chat about myself, and save our conversation to a log file. Try asking about Java, CodeAlpha, or just say hi!
+
+java,what is java|Java is a high-level, object-oriented programming language known for its portability via the JVM (Java Virtual Machine).
+
+oop,object oriented,object-oriented|Object-Oriented Programming (OOP) is a paradigm based on objects and classes, using concepts like inheritance, encapsulation, polymorphism, and abstraction.
+
+codealpha,code alpha|CodeAlpha is a software development company offering internship programs in domains like Java, Python, Web Development, and more.
+
+internship,certificate|To get your CodeAlpha certificate, complete at least 2-3 tasks from your domain, upload code to GitHub, and post a LinkedIn video with the repo link.
+
+jvm,virtual machine|The JVM (Java Virtual Machine) runs compiled Java bytecode, making Java programs platform-independent.
+
+arraylist,array list|ArrayList is a resizable array implementation in Java's collections framework, useful when you don't know the size in advance.
+
+exception,try catch,error handling|Java uses try-catch blocks to handle exceptions and prevent program crashes from runtime errors.
+
+multithreading,thread|Multithreading in Java allows multiple parts of a program to run concurrently using the Thread class or Runnable interface.
+
+file handling,file io,fileio|Java handles files using classes like FileReader, BufferedReader, FileWriter, and the java.nio.file package.
+
+swing,gui|Swing is Java's GUI toolkit used to build desktop applications with windows, buttons, text fields, and other components.
+
+joke,funny|Why do programmers prefer dark mode? Because light attracts bugs!
+
+weather|I can't check live weather, but I hope it's nice wherever you are!
+
+time,date|I don't have access to the system clock right now, but you can check your device's clock!
+
+inheritance|Inheritance lets a class (subclass) acquire fields and methods from another class (superclass), promoting code reuse.
+
+polymorphism|Polymorphism allows objects to take many forms — typically via method overriding (runtime) or overloading (compile-time).
+
+encapsulation|Encapsulation means bundling data and methods inside a class and restricting direct access using access modifiers like private.
+
+abstraction|Abstraction means hiding implementation details and showing only the essential features, often via abstract classes or interfaces.
+
+interface,abstract class|An interface defines a contract of methods a class must implement; an abstract class can have both implemented and unimplemented methods.
+
+constructor|A constructor is a special method used to initialize objects, sharing the same name as the class and having no return type.
+
+static keyword,static|The static keyword means a member belongs to the class itself rather than any particular instance.
+
+final keyword,final|The final keyword in Java can make a variable constant, prevent method overriding, or prevent class inheritance.
+
+string,string class|The String class in Java represents immutable sequences of characters; use StringBuilder for mutable string operations.
+
+hashmap,hash map|HashMap stores data as key-value pairs and offers fast O(1) average lookup time using hashing.
+
+collections framework,collections|The Java Collections Framework provides interfaces and classes like List, Set, Map, and their implementations for storing groups of data.
+
+generics|Generics let you write classes and methods that work with any data type while maintaining compile-time type safety.
+
+lambda,lambda expression|Lambda expressions, introduced in Java 8, allow you to write concise anonymous functions, often used with functional interfaces.
+
+stream api,streams|The Stream API processes collections in a functional style, supporting operations like filter, map, and reduce.
+
+spring,spring framework|Spring is a popular Java framework for building enterprise applications, offering dependency injection and modules like Spring MVC and Spring Boot.
+
+hibernate,orm|Hibernate is an ORM (Object-Relational Mapping) framework that maps Java objects to database tables, simplifying database operations.
+
+jdbc,database connection|JDBC (Java Database Connectivity) is an API that lets Java applications connect to and interact with relational databases.
+
+git,github|Git is a version control system for tracking code changes; GitHub is a platform for hosting Git repositories online.
+
+linkedin,video|For your CodeAlpha submission, post a short video on LinkedIn explaining your project and tag @CodeAlpha along with your GitHub repo link.
+
+task,tasks,project ideas|For Java, CodeAlpha offers tasks like a Student Grade Tracker, Stock Trading Platform, AI Chatbot, and Hotel Reservation System.
+
+deadline,how much time|Check your offer letter or WhatsApp group for the exact deadline — internship duration varies, so confirm with CodeAlpha directly.
+
+contact,email,whatsapp|You can reach CodeAlpha at services@codealpha.tech or via WhatsApp at +91 9336576683.
+
+age,old are you|I don't have an age — I'm just lines of Java code!
+
+favorite color,favorite food|As a chatbot, I don't eat or see color, but I do love a clean, well-commented codebase!
+
+love you,i love you|That's sweet! I'm just a program, but I appreciate the kindness.
+
+sorry|No worries at all! How can I help you?
+
+ok,okay,alright,thankyou|Got it! Let me know if you have any other questions.
