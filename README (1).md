@@ -57,4 +57,4 @@ Bot: Why do programmers prefer dark mode? Because light attracts bugs!
 CodeAlpha Java Programming Internship — Task 3: Artificial Intelligence Chatbot.
 
 ## Author
-*(add your name/GitHub handle here)*
+M.Vishnu Varthan - https://github.com/Vishnu8681/CodeAlpha_AIChatbot
